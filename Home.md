@@ -3,3 +3,4 @@ Welcome to my SEC-345-Infromation-Assurance Tech Journal!
 * [[Risk Management Framework]]
 * [[NIST-800-171]]
 * [[Cybersecurity Assessments]]
+* [[Cybersecurity relevant regulations]]
